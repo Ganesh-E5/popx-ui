@@ -8,7 +8,7 @@ A pixel-perfect React implementation of the **PopX** mobile app interface, built
 
 | | URL |
 |---|---|
-| **Live Demo** | ``|
+| **Live Demo** | `https://popx-ui-rho.vercel.app/`|
 | **GitHub Repo** | `https://github.com/Ganesh-E5/popx-ui` |
 | **Design Reference** | [Adobe XD Design](https://xd.adobe.com/view/b68eea25-003d-4a5d-8fdd-d463eeb20b32-e3dd) |
 
